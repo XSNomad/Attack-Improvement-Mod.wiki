@@ -1,23 +1,21 @@
-
-
-**        AIM 4.1.0 Beta Settings to be removed**
+**        AIM 4.0.1 Alpha Settings to be removed**
 =====================================================
   "FixMultiTargetBackout": true : No Longer Needed
-  "ShiftKeyReverseSelection": true : No Longer Needed
-  "CtrlClickDisableWeapon": true, : No Longer Needed
-  "ShowAmmoInTooltip": true : No Longer Needed
   "FixPaperDollRearStructure": true : No Longer Needed
   "ShowUnderArmourDamage": true : No Longer Needed
 
-**                   AIM 4.1.0 Maybes**
+**                   AIM 4.0.1 Maybes**
 =====================================================
   "FunctionKeySelectPC": true : Need to find out how I can cast to this. 
 
 
 **                 AIM 4.1.0 Beta Keep**
 =====================================================
+  "ShiftKeyReverseSelection": true
+  "CtrlClickDisableWeapon": true (Part of ShiftKey)
   "AggressiveMultiTargetAssignment": true,
   "LabelPaperDollSide": true,
+  "ShowAmmoInTooltip": true : No Longer Needed
   "ShowEnemyAmmoInTooltip": false,
   "ShortPilotHint": "G:{3} P:{4} G:{5} T:{6}",
   "ShowReducedWeaponDamage": true,
